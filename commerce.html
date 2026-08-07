@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>이재훈 | 이커머스 퍼포먼스 마케터</title>
+<meta name="description" content="이커머스 퍼포먼스 마케터 이재훈. 소비자 트렌드 분석부터 상품 소구점 도출, 구매 퍼널 설계, ROAS 최적화까지. ROAS 1,800% · D2C 20개사 총괄 · 60+ 브랜드.">
+<meta property="og:title" content="이재훈 | 이커머스 퍼포먼스 마케터">
+<meta property="og:description" content="트렌드 분석 → 상품 소구점 → 매체 믹스 → 구매 퍼널 최적화 — ROAS 1,800% · D2C 브랜드 20개사 총괄">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://lmorejh.github.io/jay_portfolio/commerce.html">
+<style>
+:root{
+  --bg:#0d1117; --bg2:#161b22; --card:#1c2333; --line:#2d3748;
+  --txt:#e6edf3; --sub:#8b949e; --accent:#4f9cf9; --accent2:#f97316;
+  --grad:linear-gradient(135deg,#4f9cf9,#8b5cf6);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--txt);font-family:'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif;line-height:1.6}
+a{color:var(--accent);text-decoration:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+nav{position:sticky;top:0;z-index:99;background:rgba(13,17,23,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:60px}
+nav .logo{font-weight:800;font-size:1.05rem}
+nav ul{display:flex;gap:22px;list-style:none}
+nav a{color:var(--sub);font-size:.9rem}
+nav a:hover{color:var(--txt)}
+.hero{padding:90px 0 70px;background:radial-gradient(ellipse at 30% 0%,rgba(79,156,249,.14),transparent 60%)}
+.hero .tag{display:inline-block;padding:6px 14px;border:1px solid var(--accent);border-radius:999px;color:var(--accent);font-size:.85rem;margin-bottom:20px}
+.hero h1{font-size:clamp(2.2rem,5vw,3.4rem);font-weight:900;line-height:1.2}
+.hero h1 span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.sub{color:var(--sub);font-size:1.15rem;margin:14px 0 30px}
+.info-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin-top:10px}
+.info-grid .cell{background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.info-grid .k{color:var(--sub);font-size:.78rem;margin-bottom:4px}
+.info-grid .v{font-weight:700;font-size:.95rem}
+section{padding:70px 0}
+h2.sec{font-size:1.7rem;font-weight:800;margin-bottom:8px}
+p.sec-sub{color:var(--sub);margin-bottom:36px}
+h2.sec em{font-style:normal;color:var(--accent);font-size:.9rem;display:block;letter-spacing:.15em;text-transform:uppercase;margin-bottom:6px}
+.about-box{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:28px;margin-bottom:28px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;text-align:center}
+.stat .num{font-size:1.9rem;font-weight:900;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat .lbl{color:var(--sub);font-size:.85rem;margin-top:4px}
+ul.core{list-style:none;margin-top:14px}
+ul.core li{padding:6px 0 6px 24px;position:relative;color:var(--txt)}
+ul.core li::before{content:"▸";position:absolute;left:4px;color:var(--accent)}
+/* FUNNEL */
+.funnel{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin-top:24px}
+.fn{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.fn .step{font-size:.72rem;letter-spacing:.14em;color:var(--accent2);font-weight:800;margin-bottom:6px}
+.fn h4{font-size:1rem;margin-bottom:6px}
+.fn p{color:var(--sub);font-size:.84rem;line-height:1.55}
+.proj{background:var(--bg2);border:1px solid var(--line);border-radius:18px;padding:32px;margin-bottom:26px}
+.proj.featured{border:1px solid rgba(79,156,249,.5);box-shadow:0 0 40px rgba(79,156,249,.08)}
+.proj .badge{display:inline-block;font-size:.75rem;font-weight:700;padding:4px 12px;border-radius:999px;background:rgba(79,156,249,.15);color:var(--accent);margin-bottom:12px}
+.proj .badge.orange{background:rgba(249,115,22,.15);color:var(--accent2)}
+.proj h3{font-size:1.35rem;font-weight:800;margin-bottom:4px}
+.proj .meta{color:var(--sub);font-size:.85rem;margin-bottom:18px}
+.kpis{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:20px}
+.kpis .kpi{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 18px;min-width:120px}
+.kpis .kpi b{display:block;font-size:1.25rem;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.kpis .kpi span{color:var(--sub);font-size:.75rem}
+.proj h4{font-size:.85rem;color:var(--accent);letter-spacing:.1em;margin:16px 0 8px;text-transform:uppercase}
+.proj ul{list-style:none}
+.proj ul li{padding:4px 0 4px 22px;position:relative;font-size:.95rem}
+.proj ul li::before{content:"–";position:absolute;left:4px;color:var(--sub)}
+.result{margin-top:18px;padding:14px 18px;border-left:3px solid var(--accent);background:rgba(79,156,249,.07);border-radius:0 10px 10px 0;font-size:.95rem;font-weight:600}
+table.tbl{width:100%;border-collapse:collapse;margin-top:14px;font-size:.88rem}
+table.tbl th,table.tbl td{border:1px solid var(--line);padding:9px 12px;text-align:left}
+table.tbl th{background:var(--card);color:var(--accent);font-size:.8rem;letter-spacing:.04em}
+table.tbl td.num{text-align:right;font-variant-numeric:tabular-nums}
+.tl{position:relative;margin-left:8px}
+.tl::before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.tl-item{position:relative;padding:0 0 26px 36px}
+.tl-item::before{content:"";position:absolute;left:0;top:6px;width:16px;height:16px;border-radius:50%;background:var(--bg);border:3px solid var(--accent)}
+.tl-item .period{color:var(--accent);font-size:.82rem;font-weight:700}
+.tl-item .co{font-weight:800;font-size:1.05rem;margin:2px 0}
+.tl-item .role{color:var(--sub);font-size:.85rem}
+.tl-item .desc{font-size:.9rem;margin-top:4px}
+.tl-item .hl{display:inline-block;margin-top:6px;font-size:.78rem;background:rgba(139,92,246,.15);color:#b79bff;padding:3px 10px;border-radius:999px}
+.caps{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.cap{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:24px}
+.cap h3{font-size:1rem;margin-bottom:14px;color:var(--accent)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{background:var(--card);border:1px solid var(--line);padding:6px 13px;border-radius:999px;font-size:.82rem}
+.contact{text-align:center;background:var(--bg2);border:1px solid var(--line);border-radius:20px;padding:50px 30px}
+.contact h2{font-size:1.6rem;font-weight:800;margin-bottom:10px}
+.contact p{color:var(--sub);margin-bottom:26px}
+.btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-block;padding:13px 30px;border-radius:12px;font-weight:700;font-size:.95rem}
+.btn.primary{background:var(--grad);color:#fff}
+.btn.ghost{border:1px solid var(--line);color:var(--txt)}
+footer{border-top:1px solid var(--line);padding:28px 0;text-align:center;color:var(--sub);font-size:.85rem}
+@media(max-width:640px){nav ul{display:none}section{padding:50px 0}table.tbl{font-size:.78rem}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <div class="logo">LEE JAE HOON</div>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#how">How I Work</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#career">Career</a></li>
+      <li><a href="#capabilities">Capabilities</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="tag">E-Commerce Performance Marketing</span>
+    <h1>이재훈 <span>LEE JAE HOON</span></h1>
+    <p class="sub">트렌드 분석 → 상품 소구점 → 매체 믹스 → 구매 퍼널 최적화까지 직접 실행하는 이커머스 퍼포먼스 마케터</p>
+    <div class="info-grid">
+      <div class="cell"><div class="k">전문 영역</div><div class="v">D2C · 커머스 퍼포먼스</div></div>
+      <div class="cell"><div class="k">주력 채널</div><div class="v">META · 네이버 GFA·쇼핑검색 · Google</div></div>
+      <div class="cell"><div class="k">거주지</div><div class="v">경기도 고양시 일산동구</div></div>
+      <div class="cell"><div class="k">입사 가능</div><div class="v">즉시 가능</div></div>
+    </div>
+  </div>
+</header>
+
+<section id="about">
+  <div class="wrap">
+    <h2 class="sec"><em>About Me</em>광고 생태계 전체를 아는 커머스 마케터</h2>
+    <div class="about-box">
+      <p>국내 1위 미디어렙 <b>나스미디어</b>를 비롯해 매체사, 종합광고대행사, 퍼포먼스 대행사를 두루 거치며 디지털 광고 생태계 전반에 대한 <b>360도 인사이트</b>를 보유하고 있습니다. 매체 수수료 구조부터 캠페인 최적화까지, 광고비가 흐르는 모든 단계를 직접 경험했습니다. 최근에는 스마트스토어·자사몰을 운영하는 D2C 브랜드의 <b>상품 소구점 도출 → 상세페이지 → 광고 집행 → 구매 전환</b>까지를 하나의 흐름으로 설계하는 일에 집중해 왔습니다.</p>
+      <ul class="core">
+        <li>이커머스 퍼포먼스 — META · 네이버 GFA·쇼핑검색·파워링크 · Google · 카카오모먼트 ROAS/CPA 최적화</li>
+        <li>구매 퍼널 설계 — 인지 → 유입 → 장바구니 → 구매, 이탈 구간별 개선안 도출</li>
+        <li>상품 기획 연계 — 제품 USP·핵심 키워드 정의, 상세페이지 방향 설정, 광고 소재 A/B 테스트</li>
+        <li>커머스 콘텐츠·바이럴 — 스마트스토어 리뷰 · 블로그 체험단 · 카페/지식인 · 인플루언서 · 라이브커머스</li>
+        <li>브랜드 팬덤 → 구매 전환 — 캐릭터 IP 기획 및 굿즈 상품화(써브웨이 '카도군' 피크닉팩)</li>
+        <li>팀 매니징 · 조직 시스템 구축 (생산성 200% 향상) · 경쟁 PT 수주 PM</li>
+      </ul>
+    </div>
+    <div class="stats">
+      <div class="stat"><div class="num">1,800%</div><div class="lbl">최고 ROAS (코오롱제약)</div></div>
+      <div class="stat"><div class="num">584%</div><div class="lbl">도블레 ROAS (150%→584%)</div></div>
+      <div class="stat"><div class="num">20개사</div><div class="lbl">D2C 브랜드 동시 총괄 (산청엑스포)</div></div>
+      <div class="stat"><div class="num">60+</div><div class="lbl">운영 브랜드 수</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="how" style="background:var(--bg2)">
+  <div class="wrap">
+    <h2 class="sec"><em>How I Work</em>커머스 퍼포먼스 4단계</h2>
+    <p class="sec-sub">광고를 켜기 전에 무엇을 팔지부터 정리합니다</p>
+    <div class="funnel">
+      <div class="fn"><div class="step">STEP 01</div><h4>시장·트렌드 리서치</h4><p>카테고리 검색량·경쟁 강도·리뷰 분석으로 소비자가 실제로 쓰는 언어와 구매 이유를 찾습니다.</p></div>
+      <div class="fn"><div class="step">STEP 02</div><h4>상품 소구점 정의</h4><p>제품 USP와 핵심 키워드를 재정의하고, 상세페이지·광고 소재가 같은 메시지를 말하도록 맞춥니다.</p></div>
+      <div class="fn"><div class="step">STEP 03</div><h4>매체 믹스 설계</h4><p>인지·유입·전환 단계별로 매체를 분리 배치하고, 예산은 전환 기여도 기준으로 재배분합니다.</p></div>
+      <div class="fn"><div class="step">STEP 04</div><h4>퍼널 최적화</h4><p>전환 트래킹을 직접 설계해 이탈 구간을 특정하고, 소재·타겟·랜딩을 나눠 테스트합니다.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <h2 class="sec"><em>Projects</em>주요 프로젝트</h2>
+    <p class="sec-sub">상품 기획 연계부터 퍼포먼스 최적화, 브랜드 굿즈까지 — 숫자로 증명한 성과</p>
+
+    <div class="proj featured" style="background:var(--bg2)">
+      <span class="badge orange">Featured Project</span>
+      <h3>산청항노화엑스포 온라인마케팅 용역 — D2C 브랜드 20개사 총괄</h3>
+      <div class="meta">2023.07 — 2023.11 · ㈜에제드 · 제안·수주 및 PM</div>
+      <div class="kpis">
+        <div class="kpi"><b>1.8억</b><span>용역 수주 규모</span></div>
+        <div class="kpi"><b>20개사</b><span>D2C 브랜드 동시 운영</span></div>
+        <div class="kpi"><b>+60%</b><span>닥터하스킨 스토어 유입</span></div>
+        <div class="kpi"><b>End-to-End</b><span>컨설팅→집행→결과보고</span></div>
+      </div>
+      <h4>Role</h4>
+      <ul>
+        <li>제안서 작성 및 경쟁 수주 — 총 1.8억 규모 공공 온라인마케팅 용역 PM</li>
+        <li>스마트스토어·자사몰을 운영하는 건강기능식품·뷰티·식품 브랜드 20개사 1:1 마케팅 컨설팅</li>
+        <li>기업별 제품 USP·핵심 키워드 도출, 구매 퍼널 설계 및 KPI 수립 — 맞춤 컨설팅 문서 20종 제작</li>
+        <li>퍼포먼스 집행 — 네이버 GFA·쇼핑검색·파워링크, META 배너 (기업별 예산 분리 운영)</li>
+        <li>커머스 콘텐츠 — 상세페이지·리플렛 제작, 스마트스토어 리뷰, 블로그 체험단, 카페/지식인 바이럴</li>
+        <li>인플루언서·유튜브 협찬(구독 35만 채널 포함), 라이브커머스, 쇼핑몰 구축까지 통합 관리</li>
+        <li>기업별 결과보고서 작성 및 자립 운영 가이드 제공 — 발주처 최종 보고 완료</li>
+      </ul>
+      <table class="tbl">
+        <thead><tr><th>지표</th><th>내용</th></tr></thead>
+        <tbody>
+          <tr><td>닥터하스킨 스마트스토어 유입</td><td class="num">8월 5,920회 → 10월 9,487회 (+60%)</td></tr>
+          <tr><td>엑스포 특별행사 인플루언서 최고 성과</td><td class="num">도달 125,517 · 노출 139,817 · 저장 1,576</td></tr>
+          <tr><td>유튜브 협찬 최고 조회</td><td class="num">46,599회 (구독 3.9만 채널)</td></tr>
+        </tbody>
+      </table>
+      <div class="result">공공 용역 제안·수주부터 20개 D2C 브랜드의 상품 소구점 정의·광고 집행·결과보고까지 단독 PM으로 완주</div>
+    </div>
+
+    <div class="proj">
+      <span class="badge">Project 01 · 퍼포먼스 최적화</span>
+      <h3>멀티 브랜드 커머스 퍼포먼스 — 에제드</h3>
+      <div class="meta">2023.06 — 2024.04 · ㈜에제드 · 마케팅본부 팀장</div>
+      <div class="kpis">
+        <div class="kpi"><b>360%</b><span>캠페인 평균 효율 개선</span></div>
+        <div class="kpi"><b>1,800%</b><span>최고 ROAS</span></div>
+        <div class="kpi"><b>3.28%</b><span>명궁떡집 META CTR</span></div>
+      </div>
+      <h4>Role</h4>
+      <ul>
+        <li>코오롱제약 META → ROAS 280% → 1,800%</li>
+        <li>도블레 META·GFA·NSA → ROAS 150% → 584%</li>
+        <li>찍스 NSA·ACi·ASA → CPI 6,000원 → 800원</li>
+        <li>명궁떡집 META → 노출 269,231 · 클릭 8,822 · CTR 3.28% · CPC 278원</li>
+        <li>더스타일라이브(오로와 창문로봇청소기·하이퍼겔 베개) — 상품기술서 기반 소구점 도출 후 META 캠페인 설계</li>
+        <li>W클럽 META·ACi → CPI 30,000원 → 2,000원 · 미카스튜디오 META → CPA 10,000원 → 4,000원</li>
+        <li>홈앤몰쇼핑·눕 — 리딧 인플루언서 마케팅 수주 및 운영</li>
+      </ul>
+      <div class="result">코오롱 ROAS 280%→1,800% · 도블레 150%→584% · 찍스 CPI 6,000→800원 · 평균 효율 360% 개선</div>
+    </div>
+
+    <div class="proj">
+      <span class="badge">Project 02 · 제안 · 수주</span>
+      <h3>대형 광고주 경쟁 PT 및 미디어믹스 설계</h3>
+      <div class="meta">2023.06 — 2024.04 · ㈜에제드 · 수주 PM</div>
+      <div class="kpis">
+        <div class="kpi"><b>10건+</b><span>제안서 작성·발표</span></div>
+        <div class="kpi"><b>9.8억</b><span>현대자동차 제안 규모</span></div>
+        <div class="kpi"><b>월 1억</b><span>SK증권 미디어믹스</span></div>
+      </div>
+      <h4>Role</h4>
+      <ul>
+        <li>현대자동차 '24년 국내 소셜미디어 채널 운영 대행 경쟁입찰 — 연 9.8억 규모 제안(콘텐츠·META·YouTube·카카오모먼트 통합)</li>
+        <li>SK증권 비대면 계좌개설 캠페인 — 월 1억 규모 미디어믹스 설계(DA·CPA·nCPA·SNS·AC·SA 단계별 배분)</li>
+        <li>대교 아이레벨, 포렌코즈, 비즈플레이, 91컴퍼니(타파스빈) 등 제안 리딩</li>
+        <li>RFP 해석 → 시장·경쟁 분석 → 매체 전략 → 예산 시뮬레이션 → 발표까지 전 과정 담당</li>
+      </ul>
+      <div class="result">연말·연초 제안 시즌 10개+ 브랜드 제안 참여, 수주율 20% 달성</div>
+    </div>
+
+    <div class="proj">
+      <span class="badge orange">Project 03 · 브랜드 팬덤 → 구매</span>
+      <h3>SUBWAY KOREA — 연간 대행사 수주 & 캐릭터 IP 굿즈</h3>
+      <div class="meta">2018.01 — 2018.08 · ㈜더다함커뮤니케이션즈 · 마케팅사업본부 차장</div>
+      <div class="kpis">
+        <div class="kpi"><b>15억</b><span>연간 광고 예산</span></div>
+        <div class="kpi"><b>수주</b><span>경쟁 PT 최종 선정</span></div>
+        <div class="kpi"><b>카도군</b><span>자체 캐릭터 IP</span></div>
+        <div class="kpi"><b>당일 소진</b><span>피크닉팩 초기 물량</span></div>
+      </div>
+      <h4>Role</h4>
+      <ul>
+        <li>연간 대행사 경쟁 PT 기획·발표 PM — 최종 수주</li>
+        <li>네이버·카카오·Google 멀티 플랫폼 미디어 플랜</li>
+        <li>캐릭터 IP '카도군' 기획·제작 총괄 — 아보카도 시리즈 신메뉴와 연계한 굿즈 상품화</li>
+        <li>피크닉팩 상품 기획 — 세트메뉴 구매 시 3,900원 가격 설계로 객단가 상승 유도</li>
+        <li>SNS 인증샷 이벤트 설계(선착순 1만명 카카오톡 이모티콘) — UGC 확산 구조 구축</li>
+        <li>티징 → 출시 → 품절 안내 → 재입고까지 콘텐츠 시퀀스 설계, 인플루언서 협업 바이럴 영상 운영</li>
+      </ul>
+      <table class="tbl">
+        <thead><tr><th>지표</th><th>결과</th></tr></thead>
+        <tbody>
+          <tr><td>피크닉팩 초기 물량</td><td class="num">출시 당일 소진 (품절 안내 콘텐츠 별도 발행)</td></tr>
+          <tr><td>관련 해시태그 자발 생성</td><td class="num">#카도군 567 · #써브웨이피크닉팩 498 · #카도군피크닉팩 316</td></tr>
+          <tr><td>협업 바이럴 영상 조회</td><td class="num">159,420회</td></tr>
+          <tr><td>자사 채널 출시 안내 도달</td><td class="num">13,458</td></tr>
+        </tbody>
+      </table>
+      <div class="result">경쟁 PT 최종 수주 · 연 15억 예산 집행 총괄 · 캐릭터 IP를 굿즈 상품으로 만들어 출시 당일 완판·UGC 1,300건+ 확산</div>
+    </div>
+
+    <div class="proj">
+      <span class="badge">Project 04 · 소비재 플래닝</span>
+      <h3>60+ 브랜드 플래닝 총괄 — 세움플래닛</h3>
+      <div class="meta">2021.07 — 2022.10 · ㈜세움플래닛 · 디지털플래닝팀 총괄수석</div>
+      <div class="kpis">
+        <div class="kpi"><b>60+</b><span>브랜드 총괄</span></div>
+        <div class="kpi"><b>DA·SA·VA·NA</b><span>통합 플래닝</span></div>
+        <div class="kpi"><b>200%↑</b><span>조직 생산성</span></div>
+      </div>
+      <h4>Role</h4>
+      <ul>
+        <li>쥬비스 다이어트 — CPA·CPC 퍼포먼스 총괄</li>
+        <li>미리미리 숙취해소환 — 소비재 브랜드 런칭 총괄</li>
+        <li>뷰티·다이어트·건강기능 등 소비재 버티컬 시즌·프로모션 단위 매체 믹스 설계</li>
+        <li>펀블 부동산 조각투자 앱 — 8개월 마케팅 총괄, 공모 집중 캠페인(19일) 설치 43,742건·설치단가 1,477원</li>
+        <li>그룹메일·전자결재 도입, 조직 개편 — 생산성 200% 향상</li>
+      </ul>
+      <div class="result">60여 개 브랜드 DA·SA·VA·NA 플래닝 총괄 · 소비재 런칭 마케팅 다수 집행</div>
+    </div>
+  </div>
+</section>
+
+<section id="career" style="background:var(--bg2)">
+  <div class="wrap">
+    <h2 class="sec"><em>Career</em>경력 타임라인</h2>
+    <p class="sec-sub">2005년부터 미디어렙 → 매체사 → 종합대행사 → 퍼포먼스 대행사까지</p>
+    <div class="tl">
+      <div class="tl-item"><div class="period">2024.06 — 2025.01</div><div class="co">㈜와이즈맥스</div><div class="role">어카운트그룹 · 팀장</div><div class="desc">더존비즈온, 웰리힐리파크, 우미건설 등 15개+ 브랜드 총괄</div><span class="hl">15+ 브랜드 동시 운영</span></div>
+      <div class="tl-item"><div class="period">2023.06 — 2024.04</div><div class="co">㈜에제드</div><div class="role">마케팅본부 · 팀장</div><div class="desc">산청엑스포 1.8억 용역 수주·PM · 캠페인 평균 효율 360% 개선 — ROAS 1,800%</div><span class="hl">D2C 20개사 총괄</span></div>
+      <div class="tl-item"><div class="period">2021.07 — 2022.10</div><div class="co">㈜세움플래닛</div><div class="role">디지털플래닝팀 · 총괄수석</div><div class="desc">60여 개 브랜드 DA·SA·VA·NA 플래닝 총괄</div><span class="hl">60+ 브랜드 총괄</span></div>
+      <div class="tl-item"><div class="period">2019.02 — 2021.06</div><div class="co">독립 디지털 마케팅 컨설턴트</div><div class="role">프리랜서</div><div class="desc">한화 불꽃앱 CPI 700원 · 페이코인 · 스타트업 마케팅 세팅</div><span class="hl">한화 불꽃앱 목표 42% 절감</span></div>
+      <div class="tl-item"><div class="period">2015.09 — 2019.02</div><div class="co">㈜더다함커뮤니케이션즈</div><div class="role">마케팅사업본부 · 차장 (팀장급)</div><div class="desc">써브웨이 15억 · 아이파킹 10억 · 건설사 40억 — 총 65억+ 집행</div><span class="hl">총 65억+ 집행</span></div>
+      <div class="tl-item"><div class="period">2013.03 — 2015.06</div><div class="co">㈜미디어홀릭 (모드미디어코리아)</div><div class="role">광고본부 · 팀장</div><div class="desc">100여 개 뷰티·패션 매체 — 구찌·샤넬·에스티로더 캠페인</div></div>
+      <div class="tl-item"><div class="period">2011.09 — 2013.03</div><div class="co">㈜제이큐브인터렉티브</div><div class="role">상품기획실 · 대리</div><div class="desc">중앙일보·JTBC 계열 광고상품 기획 — JTBC 개국 런칭</div><span class="hl">JTBC 광고상품 런칭</span></div>
+      <div class="tl-item"><div class="period">2010.04 — 2011.01</div><div class="co">㈜디트라이브</div><div class="role">뉴미디어실 · 대리</div><div class="desc">SK엔크린닷컴 매체화 및 신규 광고상품 기획·고도화</div></div>
+      <div class="tl-item"><div class="period">2008.11 — 2010.01</div><div class="co">㈜판도라티비</div><div class="role">광고사업본부 · 대리</div><div class="desc">판도라TV 동영상 광고 상품기획 및 캠페인 운영</div></div>
+      <div class="tl-item"><div class="period">2007.07 — 2008.11</div><div class="co">㈜나스미디어</div><div class="role">광고사업본부 · 사원</div><div class="desc">국내 1위 미디어렙 — 신규 매체 발굴 및 미디어플래닝</div></div>
+      <div class="tl-item"><div class="period">2005.11 — 2006.11</div><div class="co">㈜애드클릭네트웍스</div><div class="role">광고사업본부 · 사원</div><div class="desc">광고솔루션 TGP 개발 지원 및 매체 광고 운영</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="capabilities">
+  <div class="wrap">
+    <h2 class="sec"><em>Capabilities</em>전문 역량</h2>
+    <p class="sec-sub">매체 실행력, 상품·콘텐츠 기획, 커머스 버티컬 경험의 3박자</p>
+    <div class="caps">
+      <div class="cap"><h3>커머스 퍼포먼스</h3><div class="chips"><span>Meta (FB·IG) Ads</span><span>네이버 GFA</span><span>네이버 쇼핑검색</span><span>네이버 파워링크</span><span>Google Ads</span><span>카카오 모먼트</span><span>카탈로그(DPA)</span></div></div>
+      <div class="cap"><h3>상품 · 콘텐츠 기획</h3><div class="chips"><span>제품 USP 정의</span><span>핵심 키워드 설계</span><span>상세페이지 기획</span><span>광고 소재 A/B 테스트</span><span>상품기술서 해석</span><span>제안서·수주 PT</span></div></div>
+      <div class="cap"><h3>커머스 콘텐츠·바이럴</h3><div class="chips"><span>스마트스토어 리뷰</span><span>블로그 체험단</span><span>카페·지식인 바이럴</span><span>인플루언서 시딩</span><span>유튜브 협찬</span><span>라이브커머스</span><span>캐릭터 IP·굿즈</span></div></div>
+      <div class="cap"><h3>데이터 · 분석</h3><div class="chips"><span>Google Analytics</span><span>GTM</span><span>Meta Pixel</span><span>전환 트래킹 설계</span><span>구매 퍼널 분석</span><span>미디어믹스 시뮬레이션</span></div></div>
+      <div class="cap"><h3>버티컬 경험</h3><div class="chips"><span>건강기능식품</span><span>뷰티·화장품</span><span>F&B / 프랜차이즈</span><span>리빙·가전</span><span>패션·럭셔리</span><span>앱 마케팅 (CPI/CPA)</span><span>부동산 분양</span></div></div>
+      <div class="cap"><h3>리더십 · 협업</h3><div class="chips"><span>팀 빌딩</span><span>업무 시스템 구축</span><span>경영진 보고</span><span>기획MD·디자이너 협업</span><span>발주처·공공기관 대응</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="contact">
+      <h2>상품이 팔리는 구조를 함께 만들겠습니다</h2>
+      <p>트렌드 분석부터 상품 소구점 정의, 광고 집행, 구매 퍼널 최적화까지 — 커머스 퍼포먼스 전 과정을 맡을 사람이 필요하시다면 편하게 연락 주세요. 즉시 합류 가능합니다.</p>
+      <div class="btns">
+        <a class="btn primary" href="mailto:lmorejh@gmail.com">이메일 보내기</a>
+        <a class="btn ghost" href="index.html">전체 포트폴리오 보기</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>© 2026 이재훈 · E-Commerce Performance Marketing Portfolio</footer>
+
+</body>
+</html>
